@@ -5,6 +5,7 @@
 # 1 SFT
 
 
+
 ## 1.1 执行脚本
 deepspeed/launcher/runner.py ——>openrlhf/cli/train_sft.py——>openrlhf/models/actor.py
 ### 1.1.1 deepspeed/launcher/runner.py 
