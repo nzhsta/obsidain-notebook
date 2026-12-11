@@ -50,8 +50,8 @@
       "loadUserSettings": true,
       "enableChrome": false,
       "visibleModels": [
-        "haiku",
-        "opus"
+        "opus",
+        "sonnet"
       ],
       "modelAliases": {},
       "environmentVariables": "",
@@ -59,9 +59,9 @@
       "selectedModels": [
         {
           "value": "opus",
-          "label": "deepseek-v4-pro",
+          "label": "deepseek-v4-flash",
           "description": "Custom Opus model (1M context)",
-          "resolvedModel": "deepseek-v4-pro[1M]",
+          "resolvedModel": "deepseek-v4-flash[1M]",
           "reasoningMetadataResolved": true,
           "supportedEffortLevels": [
             "low",
@@ -72,10 +72,10 @@
           ]
         },
         {
-          "value": "haiku",
-          "label": "deepseek-v4-flash",
-          "description": "Custom Haiku model",
-          "resolvedModel": "deepseek-v4-flash",
+          "value": "sonnet",
+          "label": "deepseek-v4-pro",
+          "description": "Custom Sonnet model (1M context)",
+          "resolvedModel": "deepseek-v4-pro[1M]",
           "reasoningMetadataResolved": true,
           "supportedEffortLevels": [
             "low",
@@ -161,12 +161,8 @@
     "model": "haiku"
   },
   "inlineEditModel": null,
-  "savedProviderModel": {
-    "claude": "haiku"
-  },
-  "savedProviderEffort": {
-    "claude": "high"
-  },
+  "savedProviderModel": {},
+  "savedProviderEffort": {},
   "savedProviderServiceTier": {},
   "savedProviderPermissionMode": {
     "claude": "auto"
